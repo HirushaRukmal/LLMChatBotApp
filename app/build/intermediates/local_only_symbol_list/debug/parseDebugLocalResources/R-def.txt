@@ -1,0 +1,17 @@
+R_DEF: Internal format may change without notice
+local
+id buttonGo
+id buttonSend
+id editMessage
+id editUsername
+id recyclerChat
+id textBotMessage
+id textBotTime
+id textUserMessage
+id textUserTime
+layout activity_chat
+layout activity_login
+layout item_message_bot
+layout item_message_user
+string app_name
+style Theme.LLMChatBot

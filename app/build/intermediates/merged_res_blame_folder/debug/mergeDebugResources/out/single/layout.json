@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.example.llmchatbot.app-mergeDebugResources-37:/layout/activity_login.xml",
+        "source": "com.example.llmchatbot.app-main-40:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.llmchatbot.app-mergeDebugResources-37:/layout/item_message_bot.xml",
+        "source": "com.example.llmchatbot.app-main-40:/layout/item_message_bot.xml"
+    },
+    {
+        "merged": "/Users/hirusharukmal/.gradle/daemon/9.3.1/com.example.llmchatbot.app-mergeDebugResources-37:/layout/activity_chat.xml",
+        "source": "/Users/hirusharukmal/.gradle/daemon/9.3.1/com.example.llmchatbot.app-main-40:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "/Users/hirusharukmal/.gradle/daemon/9.3.1/com.example.llmchatbot.app-mergeDebugResources-37:/layout/item_message_bot.xml",
+        "source": "/Users/hirusharukmal/.gradle/daemon/9.3.1/com.example.llmchatbot.app-main-40:/layout/item_message_bot.xml"
+    },
+    {
+        "merged": "/Users/hirusharukmal/.gradle/daemon/9.3.1/com.example.llmchatbot.app-mergeDebugResources-37:/layout/activity_login.xml",
+        "source": "/Users/hirusharukmal/.gradle/daemon/9.3.1/com.example.llmchatbot.app-main-40:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.llmchatbot.app-mergeDebugResources-37:/layout/activity_chat.xml",
+        "source": "com.example.llmchatbot.app-main-40:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "com.example.llmchatbot.app-mergeDebugResources-37:/layout/item_message_user.xml",
+        "source": "com.example.llmchatbot.app-main-40:/layout/item_message_user.xml"
+    },
+    {
+        "merged": "/Users/hirusharukmal/.gradle/daemon/9.3.1/com.example.llmchatbot.app-mergeDebugResources-37:/layout/item_message_user.xml",
+        "source": "/Users/hirusharukmal/.gradle/daemon/9.3.1/com.example.llmchatbot.app-main-40:/layout/item_message_user.xml"
+    }
+]
