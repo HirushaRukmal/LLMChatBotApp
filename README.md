@@ -28,14 +28,3 @@ This Android application is a simple AI-powered chatbot app developed in Kotlin 
 2. Sync Gradle
 3. Run the app on an emulator or Android device
 4. Enter a username and start chatting
-
-## LLM Backend Notes
-The code includes a configurable API service.
-If no API URL or key is configured, the app will use a fallback local response so the UI and Room history still work for demonstration.
-
-## Author
-- Your Name
-- Your Student ID
-
-## LLM Usage Declaration
-ChatGPT was used to help debug parts of the code, structure the README.md file, and prepare the final submission document for this task.
